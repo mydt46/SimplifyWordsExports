@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Export</title>
+    <link rel="stylesheet" href="data/style.css" />
+    <!-- Favicon SVG -->
+    <link rel="icon" type="image/png" href="images/icon-letter-e.png" />
+  </head>
+  <body>
+    <nav class="topnav">
+      <a href="index.html">🏠 Trang chủ</a>
+      <a href="02.html" class="active">Test file</a>
+    </nav>
+
+    <div class="header">
+      <h1>🎪 Export từ vựng</h1>
+      <p>
+        Nhìn hình, chọn vị trí của từ, gõ từ tiếng Anh đúng vào ô trống rồi nhấn <b>Enter</b> để được data.
+      </p>
+      <div class="stats">
+        <span id="score">position:</span>
+        <span id="total"></span>
+      </div>
+    </div>
+
+    <div class="board-wrap" style="max-width: 1280px">
+      <div class="board" style="width: 1280px" id="board">
+        <img src="images/02_number.PNG" alt="Numbers" />
+
+        <div id="position-sample" class="word-wrap" style="left: 1%; top: 1%;">
+          <input type="text" class="word-input" data-index="0" style="width: 50px;">
+        </div>
+
+      </div>
+    </div>
+    <div id="result">
+    </div>
+
+    <script src="data/02-words.js"></script>
+    <script src="data/script.js"></script>
+    <script src="data/position.js"></script>
+  </body>
+</html>
